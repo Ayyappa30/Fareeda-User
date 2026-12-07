@@ -1,0 +1,17 @@
+<svg width="330" height="32" viewBox="0 0 330 32" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="330" height="32" fill="url(#paint0_radial_14872_37247)"/>
+<rect width="330" height="32" fill="url(#pattern0_14872_37247)" fill-opacity="0.2"/>
+<defs>
+<radialGradient id="paint0_radial_14872_37247" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 16) scale(165 125.142)">
+<stop stop-color="#9F43D4"/>
+<stop offset="1" stop-color="#3771EF"/>
+</radialGradient>
+<pattern id="pattern0_14872_37247" patternUnits="userSpaceOnUse" patternTransform="matrix(11 0 0 22 0 0)" preserveAspectRatio="none" viewBox="0 0 25 50" width="1" height="1">
+<use xlink:href="#pattern0_14872_37247_inner" transform="translate(-25 0)"/>
+<g id="pattern0_14872_37247_inner">
+<path d="M12.5 0L13.5045 10.0748L21.3388 3.66117L14.9252 11.4955L25 12.5L14.9252 13.5045L21.3388 21.3388L13.5045 14.9252L12.5 25L11.4955 14.9252L3.66117 21.3388L10.0748 13.5045L0 12.5L10.0748 11.4955L3.66117 3.66117L11.4955 10.0748L12.5 0Z" fill="white"/>
+</g>
+<use xlink:href="#pattern0_14872_37247_inner" transform="translate(-12.5 25)"/>
+<use xlink:href="#pattern0_14872_37247_inner" transform="translate(12.5 25)"/>
+</pattern></defs>
+</svg>
